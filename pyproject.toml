@@ -46,6 +46,7 @@ develop = [
     "mdformat",
     "mdformat-myst",
     "mdformat-tables>=1",
+    "moto[s3]",
     "pytest",
     "pytest-cov",
     "ruff",
